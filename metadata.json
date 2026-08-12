@@ -1,0 +1,6 @@
+{
+  "name": "QuickBite - CJC Canteen Pre-Order",
+  "description": "Pre-order canteen food, track live queue status, and collect food seamlessly at Catholic Junior College canteen stalls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
